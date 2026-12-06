@@ -1,10 +1,6 @@
-def DistanceTravelled():
-
+def DistanceTravelled(content):
 
     pattern = {'r': 0, 'o': 1, 'y': 2, 'g': 3, 'b': 4, 'v': 5}
-
-    with open('Day-2/input.txt', 'r') as program:
-        content = program.read().strip()
 
     totalDistance = 0
     prevLight = 'r'
@@ -26,4 +22,7 @@ def DistanceTravelled():
     print(totalDistance)
 
 if __name__ == '__main__':
-    DistanceTravelled()
+    with open('Day-2/input.txt', 'r') as program:
+        content = program.read().strip()
+
+    DistanceTravelled(content)
